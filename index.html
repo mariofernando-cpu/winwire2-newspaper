@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Tiger Times: Merck Win</title>
+    <!-- Load Tailwind CSS for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Load Google Fonts: -->
+    <!-- UnifrakturCook for the "blackletter" masthead -->
+    <!-- Merriweather for headlines and body text -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet">
+    
+    <!-- Configure Tailwind to use custom fonts -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'headline': ['UnifrakturCook', 'serif'],
+                        'body': ['Merriweather', 'serif'],
+                    },
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Set the page background to a wood texture */
+        body {
+            background-image: url('https://www.transparenttextures.com/patterns/wood-pattern.png');
+            background-color: #5d4037; /* A dark wood color fallback */
+            background-repeat: repeat;
+        }
+
+        /* Set the article background to crumpled paper */
+        .newspaper-article {
+            background-image: url('https://www.transparenttextures.com/patterns/crumply-paper.png');
+            background-color: #fbfbf8; /* A very light beige, "newsprint" color */
+            background-repeat: repeat;
+            border: 1px solid #111;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+
+        /* Custom checkmark for strategic impact */
+        .impact-list-item {
+            position: relative;
+            padding-left: 2.5rem;
+        }
+        .impact-list-item::before {
+            content: '✔';
+            position: absolute;
+            left: 0;
+            top: 0.25rem;
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: #22c55e; /* green-500 */
+        }
+
+        /* A classic double-rule border */
+        .double-rule {
+            border-bottom: 4px double #000;
+        }
+        
+        /* A classic single-rule border */
+        .single-rule {
+            border-top: 1px solid #777;
+        }
+        
+        /* Grayscale images for the newspaper look */
+        .grayscale-img {
+            filter: grayscale(100%);
+            -webkit-filter: grayscale(100%);
+        }
+    </style>
+</head>
+<body class="font-body text-black">
+
+    <!-- Main Article Container -->
+    <article class="newspaper-article max-w-5xl mx-auto my-8 sm:my-16">
+
+        <!-- 1. Newspaper Masthead -->
+        <header class="p-8 text-center double-rule">
+            <div class="flex justify-between items-end text-sm text-gray-700 mb-4">
+                <span>Vol. 1, No. 1</span>
+                <span>November 11, 2025</span>
+            </div>
+            <h1 class="font-headline text-7xl sm:text-8xl font-bold text-black">
+                The Tiger Times
+            </h1>
+        </header>
+
+        <!-- 2. Article Header (Hero Section) -->
+        <section class="p-8 sm:p-12 text-center border-b border-gray-300">
+            <h2 class="font-body text-4xl sm:text-5xl font-bold text-black mb-6">
+                NEW WIN: TIGER ANALYTICS + MERCK
+            </h2>
+            <p class="text-xl sm:text-2xl text-gray-800 max-w-3xl mx-auto">
+                We’re excited to announce that Tiger Analytics has secured a POC with Merck to accelerate their HHDNA (Human Health Data & Analytics) enterprise data transformation.
+            </p>
+        </section>
+
+        <!-- 3. Main Content Body -->
+        <div class="p-8 sm:p-12 md:p-16">
+
+            <!-- Section: The Challenge & The Solution -->
+            <section class="grid md:grid-cols-2 gap-12 sm:gap-16 mb-12">
+                <!-- The Client's Problem -->
+                <div>
+                    <h3 class="font-body text-3xl font-bold text-black mb-4">The Challenge</h3>
+                    <p class="text-lg leading-relaxed text-gray-800 mb-6">
+                        Merck’s existing process for creating and onboarding data products is manual, inconsistent across regions, and can take <strong>16–24 weeks per product</strong>.
+                    </p>
+                    <p class="leading-relaxed text-gray-800">
+                        A large portion of this time is consumed by metadata curation and governance alignment, limiting the organization’s ability to scale as new brands and launches increase demand.
+                    </p>
+                </div>
+                <!-- Tiger's Solution -->
+                <div>
+                    <h3 class="font-body text-3xl font-bold text-black mb-4">Tiger's Solution</h3>
+                    <p class="leading-relaxed text-gray-800 mb-4">
+                        Tiger will demonstrate how AI and automation can transform data onboarding at scale. Leveraging our accelerators, Tiger will apply GenAI-driven metadata enrichment and ODPS-aligned specifications to automatically create, validate, and publish draft data products in their data marketplace.
+                    </p>
+                    <p class="leading-relaxed text-gray-800">
+                         By connecting metadata automation and bronze-layer ingestion, the solution will lay the foundation for Merck’s HHDNA vision.
+                    </p>
+                </div>
+            </section>
+            
+            <hr class="border-t-2 border-gray-300 my-12">
+
+            <!-- Section: Scope & Value (Full Width Callout) -->
+            <section class="mb-12">
+                <h3 class="font-body text-3xl font-bold text-black mb-4 text-center">
+                    Scope & Value
+                </h3>
+                <p class="text-lg text-center text-gray-800 max-w-3xl mx-auto leading-relaxed mb-6">
+                    Tiger Analytics will deliver a POC that anchors Merck’s HHDNA vision by automating metadata creation and accelerating data product publishing. It will auto-generate metadata, publish draft data products into Discover, capture context through a conversational interface, automate bronze-layer ingestion, and generate file specifications.
+                </p>
+                <p class="text-lg text-center text-gray-800 max-w-3xl mx-auto leading-relaxed">
+                    Beyond the POC, Tiger will shape the broader HHDNA platform strategy by developing the financial business case, crafting the executive vision, and supporting leadership alignment, positioning us as Merck’s strategic partner for HHDNA architecture and enterprise rollout.
+                </p>
+            </section>
+            
+            <hr class="border-t-2 border-gray-300 my-12">
+
+            <!-- Section: Pull Quote -->
+            <section class="my-12 sm:my-16">
+                <blockquote class="font-body text-3xl italic font-medium max-w-3xl mx-auto text-center text-black">
+                    “A Big Thank you to everyone involved — your expertise and collaboration made this win possible!!”
+                </blockquote>
+            </section>
+            
+            <hr class="border-t-2 border-gray-300 my-12">
+
+            <!-- Section: Strategic Impact -->
+            <section class="mb-12">
+                <h3 class="font-body text-4xl font-bold text-black mb-8 text-center">
+                    Strategic Impact
+                </h3>
+                <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                    <!-- Impact 1 -->
+                    <div class="bg-white/50 p-6 border border-gray-300 rounded-sm shadow-sm">
+                        <p class="impact-list-item text-lg leading-relaxed text-black">
+                            Positions Tiger Analytics as the <strong>architect of Merck’s HHDNA platform</strong>, strengthening our foothold with Central IT and placing us at the core of Merck’s next-generation data ecosystem.
+                        </p>
+                    </div>
+                    <!-- Impact 2 -->
+                    <div class="bg-white/50 p-6 border border-gray-300 rounded-sm shadow-sm">
+                        <p class="impact-list-item text-lg leading-relaxed text-black">
+                            Establishes a pathway to <strong>expand the engagement to a potential $3M+ investment in 2026</strong> as Merck operationalizes their HHDNA vision.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section: Meet the Team -->
+            <section class="mt-16 sm:mt-20 pt-16 single-rule">
+                <h3 class="font-body text-4xl font-bold text-black mb-12 text-center">
+                    Meet the Team
+                </h3>
+                
+                <div class="grid md:grid-cols-3 gap-12">
+                    
+                    <!-- EXECUTION EXCELLENCE -->
+                    <div class="text-center">
+                        <h4 class="font-body text-2xl font-bold text-black mb-8">EXECUTION EXCELLENCE</h4>
+                        <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-2 gap-x-4 gap-y-8">
+                            <div class="flex flex-col items-center">
+                                <img src="https://placehold.co/100x100/999/eee?text=Photo" alt="Headshot" class="grayscale-img w-20 h-20 rounded-full border-2 border-gray-400 mb-2 shadow-sm">
+                                <p class="font-semibold text-black text-sm">Chetan Jaamdar</p>
+                            </div>
+                            <div class="flex flex-col items-center">
+                                <img src="https://placehold.co/100x100/999/eee?text=Photo" alt="Headshot" class="grayscale-img w-20 h-20 rounded-full border-2 border-gray-400 mb-2 shadow-sm">
+                                <p class="font-semibold text-black text-sm">Udayan Goswami</p>
+                            </div>
+                            <div class="flex flex-col items-center">
+                                <img src="https://placehold.co/100x100/999/eee?text=Photo" alt="Headshot" class="grayscale-img w-20 h-20 rounded-full border-2 border-gray-400 mb-2 shadow-sm">
+                                <p class="font-semibold text-black text-sm">Vinu Dhesing</p>
+                            </div>
+                            <div class="flex flex-col items-center">
+                                <img src="https://placehold.co/100x100/999/eee?text=Photo" alt="Headshot" class="grayscale-img w-20 h-20 rounded-full border-2 border-gray-400 mb-2 shadow-sm">
+                                <p class="font-semibold text-black text-sm">Divya Kambikkanam</p>
+                            </div>
+                            <div class="flex flex-col items-center">
+                                <img src="https://placehold.co/100x100/999/eee?text=Photo" alt="Headshot" class="grayscale-img w-20 h-20 rounded-full border-2 border-gray-400 mb-2 shadow-sm">
+                                <p class="font-semibold text-black text-sm">Mario Fernando</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- RELATIONSHIP EXCELLENCE -->
+                    <div class="text-center">
+                        <h4 class="font-body text-2xl font-bold text-black mb-8">RELATIONSHIP EXCELLENCE</h4>
+                        <div class="grid grid-cols-3 md:grid-cols-2 gap-x-4 gap-y-8">
+                            <div class="flex flex-col items-center">
+                                <img src="https://placehold.co/100x100/999/eee?text=Photo" alt="Headshot" class="grayscale-img w-20 h-20 rounded-full border-2 border-gray-400 mb-2 shadow-sm">
+                                <p class="font-semibold text-black text-sm">Puneet Kaur</p>
+                            </div>
+                            <div class="flex flex-col items-center">
+                                <img src="https://placehold.co/100x100/999/eee?text=Photo" alt="Headshot" class="grayscale-img w-20 h-20 rounded-full border-2 border-gray-400 mb-2 shadow-sm">
+                                <p class="font-semibold text-black text-sm">Abhishek Das</p>
+                            </div>
+                            <div class="flex flex-col items-center">
+                                <img src="https://placehold.co/100x100/999/eee?text=Photo" alt="Headshot" class="grayscale-img w-20 h-20 rounded-full border-2 border-gray-400 mb-2 shadow-sm">
+                                <p class="font-semibold text-black text-sm">Pratyush Kumar</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- TECHNICAL EXCELLENCE -->
+                    <div class="text-center">
+                        <h4 class="font-body text-2xl font-bold text-black mb-8">TECHNICAL EXCELLENCE</h4>
+                        <div class="grid grid-cols-3 md:grid-cols-2 gap-x-4 gap-y-8">
+                            <div class="flex flex-col items-center">
+                                <img src="https://placehold.co/100x100/999/eee?text=Photo" alt="Headshot" class="grayscale-img w-20 h-20 rounded-full border-2 border-gray-400 mb-2 shadow-sm">
+                                <p class="font-semibold text-black text-sm">Sandeep Upadhyay</p>
+                            </div>
+                            <div class="flex flex-col items-center">
+                                <img src="https://placehold.co/100x100/999/eee?text=Photo" alt="Headshot" class="grayscale-img w-20 h-20 rounded-full border-2 border-gray-400 mb-2 shadow-sm">
+                                <p class="font-semibold text-black text-sm">Suprakash Nandy</p>
+                            </div>
+                            <div class="flex flex-col items-center">
+                                <img src="https://placehold.co/100x100/999/eee?text=Photo" alt="Headshot" class="grayscale-img w-20 h-20 rounded-full border-2 border-gray-400 mb-2 shadow-sm">
+                                <p class="font-semibold text-black text-sm">Sanjoy Saha</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 5. Celebration Pictures -->
+            <section class="mt-16 sm:mt-20 pt-16 single-rule">
+                <h3 class="font-body text-4xl font-bold text-black mb-8 text-center">
+                    Celebration Highlights
+                </h3>
+                <div class="grid sm:grid-cols-2 gap-6">
+                    <img src="https://placehold.co/600x400/999/eee?text=Celebration+Photo+1" alt="Celebration photo placeholder" class="grayscale-img rounded-sm border border-gray-300 w-full h-auto object-cover">
+                    <img src="https://placehold.co/600x400/999/eee?text=Celebration+Photo+2" alt="Celebration photo placeholder" class="grayscale-img rounded-sm border border-gray-300 w-full h-auto object-cover">
+                </div>
+            </section>
+
+            <!-- 6. Closing Line -->
+            <div class="mt-16 sm:mt-20 text-center pt-16 single-rule">
+                <p class="text-xl text-black leading-relaxed max-w-2xl mx-auto">
+                    A big thank you to everyone involved — your expertise and collaboration made this win possible.
+                </Example>
+            </div>
+
+        </div>
+
+        <!-- 7. Footer -->
+        <footer class="p-8 text-gray-700 text-center single-rule">
+            <p class="text-sm">© 2025 Tiger Analytics. All rights reserved.</p>
+            <p class="text-xs mt-1">Confidential Internal Communication</p>
+        </footer>
+
+    </article>
+
+</body>
+</html>
